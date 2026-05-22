@@ -1,0 +1,12 @@
+.browser-profile/
+.browser-profile-run/
+.playwright-browsers/
+courses.csv
+term-selection-failed.png
+__pycache__/
+
+# output (keep directory structure via .gitkeep)
+results/courses/*
+!results/courses/.gitkeep
+results/heatmaps/*
+!results/heatmaps/.gitkeep
